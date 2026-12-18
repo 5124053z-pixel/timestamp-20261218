@@ -6,9 +6,9 @@ SHA-256 of a manifest file (itself a list of SHA-256 hashes of 13 files), comput
 
 The files will be released later.
 
-## Second entry, 2026-12-19
+## Second entry, 2026-12-18 (UTC)
 
-SHA-256 of a second manifest file (a list of SHA-256 hashes of 22 files), computed 2026-12-18T15:26:40Z:
+SHA-256 of a second manifest file (a list of SHA-256 hashes of 19 files), computed 2026-12-18T15:26:40Z:
 
     4892801261f7e3e8b4b24acb409b84163916f5accb8b0bde131b34ceef503a18
 
